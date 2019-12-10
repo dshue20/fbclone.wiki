@@ -30,7 +30,7 @@
 | created_at      | datetime      | not null                       |
 | updated_at      | datetime      | not null                       |
 
-# comment
+# comments
 
 | **column name** | **data type** | **details**                    |
 | --------------- |:-------------:| ------------------------------ |

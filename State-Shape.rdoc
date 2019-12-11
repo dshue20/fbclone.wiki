@@ -21,7 +21,10 @@
       users: {
          3: {
             id: 3,
-            email: rich$$$boi@hotmail.com,
+            email: "rich$$$boi@hotmail.com",
+            name: "Mr. Krabs",
+            birthday: "November 30, 1942",
+            bio: "moneymoneymoneymoneymoney",
             authoredPostIds: [2],
             authoredLikeIds: [3, 4, 8, 9, 17, 18],
             authoredCommentIds: [3, 6]
@@ -29,6 +32,9 @@
          7: {
             id: 7,
             email: i<3coding@appacademy.io,
+            name: "Spongebob Squarepants",
+            birthday: "July 17, 1999",
+            bio: "I'm ready!!!",
             authoredPostIds: [1],
             authoredLikeIds: [4, 5, 10, 11, 14],
             authoredCommentIds: [1, 2, 5, 7]
@@ -60,6 +66,20 @@
             user_id: 3,
             post_id: 1
             createdAt: "April 19, 2016 at 9:13 AM"
+         }
+      },
+      friendships: {
+         2: {
+            id: 2,
+            requestor_id: 7, 
+            receiver_id: 3,
+            friends?: true
+         },
+         5: {
+            id: 5,
+            requestor_id: 7, 
+            receiver_id: 6,
+            friends?: false
          }
       }
     },

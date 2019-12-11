@@ -1,5 +1,5 @@
-`{<br/>
-   entities: {<br/>
+{<br/>
+    entities: {<br/>
       posts: {
          1: {
             id: 1,
@@ -63,4 +63,4 @@
          }
       }
    }
-}`
+}

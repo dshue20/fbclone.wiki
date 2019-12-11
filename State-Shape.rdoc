@@ -62,5 +62,17 @@
             createdAt: "April 19, 2016 at 9:13 AM"
          }
       }
+    },
+    ui: {
+      loading: {
+         true/false
+      },
+      errors: {
+         login: "Incorrect email and/or password",
+         postForm: "Post body can't be blank"
+      }
+   },
+   session: {
+      currentUserId: 3
    }
 }

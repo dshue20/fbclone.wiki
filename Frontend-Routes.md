@@ -1,0 +1,19 @@
+* /login
+  * SessionForm
+* /signup
+  * SessionForm
+* /feed
+  * PostIndex
+    * PostIndexItem
+* /users/:userId
+  * Bio
+  * PostIndex
+    * PostIndexItem
+* /posts/new
+  * PostForm
+* /posts/:postId/edit
+  * PostForm
+* /posts/:postId/comment
+  * CommentForm
+* /posts/:postId/comment/:commentId/edit
+  * CommentForm

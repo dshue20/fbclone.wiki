@@ -27,7 +27,9 @@
             bio: "moneymoneymoneymoneymoney",
             authoredPostIds: [2],
             authoredLikeIds: [3, 4, 8, 9, 17, 18],
-            authoredCommentIds: [3, 6]
+            authoredCommentIds: [3, 6],
+            friendIds: [2,5,7,11,24],
+            pendingRequesterIds: [1, 4, 8]
          },
          7: {
             id: 7,
@@ -37,49 +39,37 @@
             bio: "I'm ready!!!",
             authoredPostIds: [1],
             authoredLikeIds: [4, 5, 10, 11, 14],
-            authoredCommentIds: [1, 2, 5, 7]
+            authoredCommentIds: [1, 2, 5, 7],
+            friendIds: [2,3,5,11,19],
+            pendingRequesterIds: []
          }
       },
       likes: {
          4: {
             id: 4,
-            user_id: 3,
-            post_id: 2
+            userId: 3,
+            postId: 2
          },
          9: {
             id: 9,
-            user_id: 7,
-            post_id: 1
+            userId: 7,
+            postId: 1
          }
       },
       comments: {
          1: {
             id: 1,
             body: "I'm only making $1 :(", 
-            user_id: 7,
-            post_id: 2,
+            userId: 7,
+            postId: 2,
             createdAt: "April 19, 2016 at 4:18 AM"
          },
          9: {
             id: 9,
             body: "Great day to make money :D", 
-            user_id: 3,
-            post_id: 1
+            userId: 3,
+            postId: 1
             createdAt: "April 19, 2016 at 9:13 AM"
-         }
-      },
-      friendships: {
-         2: {
-            id: 2,
-            requestor_id: 7, 
-            receiver_id: 3,
-            friends?: true
-         },
-         5: {
-            id: 5,
-            requestor_id: 7, 
-            receiver_id: 6,
-            friends?: false
          }
       }
     },

@@ -7,4 +7,4 @@
 * Search (1 day)
 * Comments on a comment (1 day)
 * Messaging (2 days)
-* Bonus: Notifications (Tommy Pickles commented on your wall)
+* Bonus: Notifications

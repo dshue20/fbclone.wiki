@@ -11,7 +11,6 @@
 * DELETE /api/session - log out
 
 ## Posts
-* GET /api/posts/:id - returns a post
 * POST /api/posts - creates a post
 * PATCH /api/posts/:id - edits a post
 * DELETE /api/posts/:id - removes a post
@@ -19,8 +18,14 @@
 ## Likes
 * POST /api/posts/:post_id/likes - likes a post
 * DELETE /api/posts/:post_id/likes - unlikes a post
+* POST /api/comments/:comment_id/likes - likes a comment
+* DELETE /api/comments/:comment_id/likes - unlikes a comment
 
 ## Comments
 * POST /api/posts/:post_id/comments - posts a comment
-* PATCH /api/posts/:post_id/comments/:id - edits a comment
-* DELETE /api/posts/:post_id/comments - deletes a comment
+* PATCH /api/comments/:comment_id - edits a comment
+* DELETE /api/comments/:comment_id - deletes a comment
+
+## Friendships
+* POST /api/users/:id/friends - sends a friend request
+* DELETE /api/users/:id/friends - deletes a friend

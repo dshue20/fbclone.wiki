@@ -27,8 +27,8 @@
 | **column name** | **data type** | **details**                    |
 | --------------- |:-------------:| ------------------------------ |
 | id              | integer       | not null, primary key          |
-| user_id         | integer       | not null, indexed, foreign key |
-| post_id         | integer       | not null, indexed, foreign key |
+| likeable_type   | string        | not null                       |
+| likeable_id     | integer       | not null, foreign key |
 | created_at      | datetime      | not null                       |
 | updated_at      | datetime      | not null                       |
 

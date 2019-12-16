@@ -5,8 +5,10 @@
 | id              | integer       | not null, primary key     |
 | email           | string        | not null, indexed, unique |
 | password_digest | string        | not null                  |
-| name            | string        | not null                  |
-| birthday        | date          |                           |
+| fname           | string        | not null                  |
+| lname           | string        | not null                  |
+| birthday        | date          | not null                  |
+| gender          | string        | not null                  |
 | bio             | string        |                           |
 | session_token   | string        | not null, indexed, unique |
 | created_at      | datetime      | not null                  |

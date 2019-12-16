@@ -1,10 +1,10 @@
-* Profiles
-* Friending
-* Comments/posting on each others’ walls
-* News Feed
-* Likes
-* Pictures/albums
-* Search
-* Comments on a comment
-* Messaging
+* Profiles (3 days)
+* Friending (1 day)
+* Comments/posting on each others’ walls (1 day)
+* News Feed (2 days)
+* Likes (1 day)
+* Pictures/albums (1 day)
+* Search (1 day)
+* Comments on a comment (1 day)
+* Messaging (2 days)
 * Bonus: Notifications (Tommy Pickles commented on your wall)

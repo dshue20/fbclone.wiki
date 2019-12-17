@@ -5,7 +5,7 @@
             id: 1,
             body: "Great day to code today! :)",
             userId: 7,
-            likeIds: [1, 2, 5, 9, 13],
+            userLikeIds: [1, 2, 5, 9, 13],
             commentIds: [3, 6, 13],
             createdAt: "December 10, 2019 at 7:36 AM"
          },
@@ -13,7 +13,7 @@
             id: 2,
             body: "beep boop bop 100k salary",
             userId: 3,
-            likeIds: [4, 6],
+            userLikeIds: [4, 6],
             commentIds: [1],
             createdAt: "April 19, 2016 at 4:17 AM"
          }
@@ -26,8 +26,9 @@
             birthday: "November 30, 1942",
             bio: "moneymoneymoneymoneymoney",
             authoredPostIds: [2],
-            authoredLikeIds: [3, 4, 8, 9, 17, 18],
+            postLikeIds: [3, 8, 9, 18],
             authoredCommentIds: [3, 6],
+            commentLikeIds: [4, 17],
             friendIds: [2,5,7,11,24],
             pendingRequesterIds: [1, 4, 8]
          },
@@ -38,22 +39,11 @@
             birthday: "July 17, 1999",
             bio: "I'm ready!!!",
             authoredPostIds: [1],
-            authoredLikeIds: [4, 5, 10, 11, 14],
+            postLikeIds: [4, 11, 14],
             authoredCommentIds: [1, 2, 5, 7],
+            commentLikeIds: [5, 10],
             friendIds: [2,3,5,11,19],
             pendingRequesterIds: []
-         }
-      },
-      likes: {
-         4: {
-            id: 4,
-            userId: 3,
-            postId: 2
-         },
-         9: {
-            id: 9,
-            userId: 7,
-            postId: 1
          }
       },
       comments: {
@@ -62,6 +52,7 @@
             body: "I'm only making $1 :(", 
             userId: 7,
             postId: 2,
+            userLikeIds: [3, 7, 10, 12],
             createdAt: "April 19, 2016 at 4:18 AM"
          },
          9: {
@@ -69,6 +60,7 @@
             body: "Great day to make money :D", 
             userId: 3,
             postId: 1
+            userLikeIds: [2, 5],
             createdAt: "April 19, 2016 at 9:13 AM"
          }
       }

@@ -5,6 +5,7 @@
 ## Users
 * GET /api/users/:id - returns information and posts of a single user
 * POST /api/users - sign up
+* PATCH /api/users/:id - edit a user's information
 
 ## Session
 * POST /api/session - log in

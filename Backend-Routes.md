@@ -28,5 +28,6 @@
 * DELETE /api/comments/:comment_id - deletes a comment
 
 ## Friendships
-* POST /api/users/:id/friends - sends a friend request
-* DELETE /api/users/:id/friends - deletes a friend
+* POST /api/friendships - sends a friend request
+* DELETE /api/friendships/:friendship_id - deletes a friend
+* PATCH /api/friendships/:friendship_id - edit friend request status

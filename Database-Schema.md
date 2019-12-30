@@ -41,7 +41,8 @@
 | id              | integer       | not null, primary key          |
 | body            | text          | not null                       |
 | user_id         | integer       | not null, indexed, foreign key |
-| post_id         | integer       | not null, indexed, foreign key |
+| commentable_type| string        | not null                       |
+| commentable_id  | integer       | not null, indexed, foreign key |
 | created_at      | datetime      | not null                       |
 | updated_at      | datetime      | not null                       |
 
